@@ -8,11 +8,17 @@
 วิธีการควบคุมตัวละครในเกม ( tutorial )
 
 Button
+
 W-Up ( เดินขึัน )
+
 S-Down ( เดินลง )
+
 D-Right ( เดินไปทางขวา )
+
 A-Left ( เดินไปทางซ้าย )
+
 SPACE- เพื่อทำการ Interact
+
 Mouse Left Click- เพื่อที่จะ Click On Texts
 
 Stage 1 ( Living Room )
