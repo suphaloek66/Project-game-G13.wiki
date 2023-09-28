@@ -35,14 +35,18 @@ Stage 1 ( Living Room )
 
 ปริศนาที่ 1
 
-![Screenshot 2023-09-29 003616](https://github.com/suphaloek66/Project-game-G13/assets/141811309/4275b408-0a88-42c3-a5aa-acf41336df38)
 ![Screenshot 2023-09-29 003844](https://github.com/suphaloek66/Project-game-G13/assets/141811309/736635cf-d05c-427b-8437-49d23f116338)
+
+![Screenshot 2023-09-29 003616](https://github.com/suphaloek66/Project-game-G13/assets/141811309/4275b408-0a88-42c3-a5aa-acf41336df38)
+
 ![Screenshot 2023-09-29 003648](https://github.com/suphaloek66/Project-game-G13/assets/141811309/9ce09c69-6785-411a-b54b-fb7989081641)
 
 ปริศนาที่ 2
 
-![Screenshot 2023-09-29 003624](https://github.com/suphaloek66/Project-game-G13/assets/141811309/519050e8-7d2f-46ce-9914-e8d85fb306bb)
 ![Screenshot 2023-09-29 003850](https://github.com/suphaloek66/Project-game-G13/assets/141811309/1cb6347c-067a-4f79-bd13-51798799e4d0)
+
+![Screenshot 2023-09-29 003624](https://github.com/suphaloek66/Project-game-G13/assets/141811309/519050e8-7d2f-46ce-9914-e8d85fb306bb)
+
 ![Screenshot 2023-09-29 003631](https://github.com/suphaloek66/Project-game-G13/assets/141811309/9ca38847-3e8f-47cf-843b-b0f86139034d)
 
 
