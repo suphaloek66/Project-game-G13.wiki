@@ -6,6 +6,7 @@
 ![Screenshot 2023-09-29 002536](https://github.com/suphaloek66/Project-game-G13/assets/141811309/768960f8-107d-42e2-9be4-799ac5fed2d2)
 
 วิธีการควบคุมตัวละครในเกม ( tutorial )
+
 Button
 W-Up ( เดินขึัน )
 S-Down ( เดินลง )
