@@ -35,6 +35,8 @@ Stage 1 ( Living Room )
 
 ปริศนาที่ 1
 
+
+
 ![Screenshot 2023-09-29 003844](https://github.com/suphaloek66/Project-game-G13/assets/141811309/736635cf-d05c-427b-8437-49d23f116338)
 
 ![Screenshot 2023-09-29 003616](https://github.com/suphaloek66/Project-game-G13/assets/141811309/4275b408-0a88-42c3-a5aa-acf41336df38)
