@@ -3,7 +3,39 @@
 
 ## รูปแบบการเล่น
 
+![Screenshot 2023-09-29 002536](https://github.com/suphaloek66/Project-game-G13/assets/141811309/768960f8-107d-42e2-9be4-799ac5fed2d2)
 
+วิธีการควบคุมตัวละครในเกม ( tutorial )
+Button
+W-Up ( เดินขึัน )
+S-Down ( เดินลง )
+D-Right ( เดินไปทางขวา )
+A-Left ( เดินไปทางซ้าย )
+SPACE- เพื่อทำการ Interact
+Mouse Left Click- เพื่อที่จะ Click On Texts
+
+Stage 1 ( Living Room )
+
+![Screenshot 2023-09-29 003555](https://github.com/suphaloek66/Project-game-G13/assets/141811309/329ede9a-12cb-47cc-8492-fb8f714dbfc2)
+
+ให้ผู้เล่นทำการหาปริศนารูปภาพที่ได้ซ่อนเอาไว้ตามที่ต่าง ๆ ของฉากที่ 1 โดยรูปภาพเหล่านี้จะเป็นคำใบ้ในการหาตัวฆาตกร
+
+ปริศนาที่ 1
+
+![Screenshot 2023-09-29 003616](https://github.com/suphaloek66/Project-game-G13/assets/141811309/4275b408-0a88-42c3-a5aa-acf41336df38)
+![Screenshot 2023-09-29 003844](https://github.com/suphaloek66/Project-game-G13/assets/141811309/736635cf-d05c-427b-8437-49d23f116338)
+![Screenshot 2023-09-29 003648](https://github.com/suphaloek66/Project-game-G13/assets/141811309/9ce09c69-6785-411a-b54b-fb7989081641)
+
+ปริศนาที่ 2
+
+![Screenshot 2023-09-29 003624](https://github.com/suphaloek66/Project-game-G13/assets/141811309/519050e8-7d2f-46ce-9914-e8d85fb306bb)
+![Screenshot 2023-09-29 003850](https://github.com/suphaloek66/Project-game-G13/assets/141811309/1cb6347c-067a-4f79-bd13-51798799e4d0)
+![Screenshot 2023-09-29 003631](https://github.com/suphaloek66/Project-game-G13/assets/141811309/9ca38847-3e8f-47cf-843b-b0f86139034d)
+
+
+
+Stage 2
+Stage 3
 
 ### สมาชิกกลุ่ม
 
