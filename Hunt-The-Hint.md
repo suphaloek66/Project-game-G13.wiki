@@ -35,7 +35,7 @@ Stage 1 ( Living Room )
 
 ปริศนาที่ 1
 
-
+รูปภาพจะอยู่บนโต็ะผู้เล่นต้องทำการเข้าไปใกล้ๆแล้วกดปุ่ม SPACE เพื่อที่จะดูรูปภาพ
 
 ![Screenshot 2023-09-29 003844](https://github.com/suphaloek66/Project-game-G13/assets/141811309/736635cf-d05c-427b-8437-49d23f116338)
 
@@ -44,6 +44,8 @@ Stage 1 ( Living Room )
 ![Screenshot 2023-09-29 003648](https://github.com/suphaloek66/Project-game-G13/assets/141811309/9ce09c69-6785-411a-b54b-fb7989081641)
 
 ปริศนาที่ 2
+
+
 
 ![Screenshot 2023-09-29 003850](https://github.com/suphaloek66/Project-game-G13/assets/141811309/1cb6347c-067a-4f79-bd13-51798799e4d0)
 
