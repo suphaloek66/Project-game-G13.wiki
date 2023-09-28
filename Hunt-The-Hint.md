@@ -3,8 +3,6 @@
 
 ## รูปแบบการเล่น
 
-![Screenshot 2023-09-29 002536](https://github.com/suphaloek66/Project-game-G13/assets/141811309/768960f8-107d-42e2-9be4-799ac5fed2d2)
-
 วิธีการควบคุมตัวละครในเกม ( tutorial )
 
 Button
@@ -20,6 +18,9 @@ A-Left ( เดินไปทางซ้าย )
 SPACE- เพื่อทำการ Interact
 
 Mouse Left Click- เพื่อที่จะ Click On Texts
+
+![Screenshot 2023-09-29 002536](https://github.com/suphaloek66/Project-game-G13/assets/141811309/768960f8-107d-42e2-9be4-799ac5fed2d2)
+
 
 Stage 1 ( Living Room )
 
