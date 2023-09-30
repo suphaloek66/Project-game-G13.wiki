@@ -8,8 +8,8 @@ Stack เป็นเกมที่สามารถเล่นได้เ�
 กำมือ/ อยู่เฉยๆ - ปล่อยให้บล็อกเลื่อนไปเรื่อยๆจนกว่าเราจะแบมือเพื่อวาง
 
 
-**ลิ้งค์เกม** 
-
+**ลิ้งค์เกม** https://drive.google.com/file/d/1rlq_rnCWiUnbxXeqQYhF13Te4vF-cm5o/view?usp=sharing
+**คลิปตัวอย่างการเล่น** https://drive.google.com/file/d/1j--u_Xv6lsLTmbuRTluHkj9Nq_yDvLR3/view?usp=sharing
 ### สมาชิกกลุ่ม
 
 ![1](https://github.com/suphaloek66/Project-game-G13/assets/141808829/b1d01744-a60d-4a5c-8168-8e1bd94a9e52)
